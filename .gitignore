@@ -1,0 +1,28 @@
+# 상위 디렉토리의 DNN 폴더 제외
+../DNN/
+
+# Python 관련
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 결과 파일
+result/
+processing/
+
